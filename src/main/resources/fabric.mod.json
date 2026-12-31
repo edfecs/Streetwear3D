@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "streetwear3d",
+  "version": "${version}",
+  "name": "Streetwear 3D",
+  "description": "Wearable streetwear clothing and accessories.",
+  "authors": ["edfecs"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.streetwear.StreetwearMod"],
+    "client": ["ru.streetwear.client.StreetwearClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
